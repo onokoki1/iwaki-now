@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-20T23:31:07+09:00",
+  "generatedAt": "2026-12-21T03:50:14+09:00",
   "collectorVersion": "5.1",
   "weekend": {
-    "start": "2026-12-19",
-    "end": "2026-12-20",
-    "label": "12月19日(土)〜12月20日(日)"
+    "start": "2026-12-26",
+    "end": "2026-12-27",
+    "label": "12月26日(土)〜12月27日(日)"
   },
   "featureCounts": {
     "openingClosing": 6,
-    "weekendEvents": 31,
-    "weekendPicks": 16,
-    "longRunningWeekendEvents": 15
+    "weekendEvents": 19,
+    "weekendPicks": 8,
+    "longRunningWeekendEvents": 11
   },
   "sourceCount": 48,
   "sources": [
@@ -24,7 +24,6 @@
     "FUNQ",
     "Goal.com",
     "HotelBank",
-    "Infoseek",
     "KFB福島放送",
     "MOVIE WALKER PRESS",
     "More CADENCE",
@@ -48,6 +47,7 @@
     "共同通信PRワイヤー",
     "北海道新聞デジタル",
     "号外NET いわき市",
+    "山陽新聞",
     "日テレNEWS NNN",
     "日刊建設工業新聞",
     "日本共産党",
@@ -68,7 +68,7 @@
       "name": "いわき市・新着情報",
       "group": "行政",
       "ok": true,
-      "items": 55
+      "items": 53
     },
     {
       "name": "いわき市・トピックス",
@@ -80,7 +80,7 @@
       "name": "いわき市・募集情報",
       "group": "行政",
       "ok": true,
-      "items": 141
+      "items": 140
     },
     {
       "name": "福島県・いわき地方振興局",
@@ -104,7 +104,7 @@
       "name": "13地域ニュース",
       "group": "地域",
       "ok": true,
-      "items": 66
+      "items": 69
     },
     {
       "name": "いわきFC",
@@ -116,7 +116,7 @@
       "name": "いわき観光",
       "group": "観光・文化",
       "ok": true,
-      "items": 56
+      "items": 54
     },
     {
       "name": "いわき経済",
@@ -134,13 +134,13 @@
       "name": "いわき開店・閉店",
       "group": "開店・閉店",
       "ok": true,
-      "items": 63
+      "items": 62
     },
     {
       "name": "いわき週末イベント",
       "group": "イベント",
       "ok": true,
-      "items": 67
+      "items": 66
     },
     {
       "name": "いわき市イベントカレンダー 2026/12",
@@ -206,6 +206,164 @@
       "detailPath": "news/3d05323300635eff6f.html"
     },
     {
+      "id": "32a477433cd482a065",
+      "title": "開催期間：2026年11月21日(土)～2027年1月11日(月・祝) 小名浜の冬を、青い光のイルミネーションが包み込む 11月21日(土)～2027年1月11日(月・祝)までの期間中、小名浜アクアマリンパークにて、イルミネーションイベント「ONAHAMA BLUE Aquamarine park Illumination」が開催さ…",
+      "summary": "いわき市観光サイト・イベントに掲載されたイベント情報です。開催日：2026年11月21日〜2027年1月11日。詳細は公式ページでご確認ください。",
+      "category": "イベント",
+      "area": "小名浜",
+      "publishedAt": "2026-12-21T03:50:04+09:00",
+      "source": "いわき市観光サイト",
+      "sourceUrl": "https://kankou-iwaki.or.jp/event/52119",
+      "sourceGroup": "イベント",
+      "via": "tourism-event-list",
+      "note": "公式イベント情報から開催日・開催期間を自動取得。内容は公式ページで確認してください。",
+      "eventDates": [
+        {
+          "start": "2026-11-21",
+          "end": "2027-01-11"
+        }
+      ],
+      "eventStart": "2026-11-21",
+      "eventEnd": "2027-01-11",
+      "eventDateConfidence": 98,
+      "eventDateSource": "いわき市観光サイト・イベント",
+      "eventDateSourceUrl": "https://kankou-iwaki.or.jp/event/52119",
+      "eventDateEvidence": "ONAHAMA BLUE Aquamarine park Illumination 開催期間：2026年11月21日(土)～2027年1月11日(月・祝) 小名浜の冬を、青い光のイルミネーションが包み込む 11月21日(土)～2027年1月11日(月・祝)までの期間中、小名浜アクアマリンパークにて、イルミネーションイベント「ONAHAMA BLUE Aqua",
+      "eventDateMethod": "tourism-event-list",
+      "eventDateCheckedAt": "2026-12-21T03:50:04+09:00",
+      "relatedSources": [],
+      "coverageCount": 1,
+      "priorityScore": 41,
+      "isBreaking": false,
+      "isOpeningClosing": false,
+      "eventDateLabel": "2026年11月21日〜2027年1月11日",
+      "isWeekendEvent": true,
+      "detailPath": "news/32a477433cd482a065.html",
+      "weekendRankScore": 34,
+      "weekendEventGroup": "weekend-pick",
+      "weekendRankLabel": "今週末開催中",
+      "weekendRankReasons": [
+        "公式日程"
+      ],
+      "isLongRunningEvent": false
+    },
+    {
+      "id": "ee29f86e230d22f61a",
+      "title": "開催期間：2026年12月19日(土)～1月11日(月) 見る、見つける！冬休みはアンモナイトセンターへ！ 12月19日(土)～1月11日(月)までの期間中、いわき市アンモナイトセンターでは、令和8年度冬の企画展「今年の化石」を開催いたします。 ★展示を楽しむ★ むかし石炭を掘っていた地層から見つかった哺乳類や…",
+      "summary": "いわき市観光サイト・イベントに掲載されたイベント情報です。開催日：1月11日・2026年12月19日〜2027年1月11日。詳細は公式ページでご確認ください。",
+      "category": "イベント",
+      "area": "全市",
+      "publishedAt": "2026-12-21T03:50:04+09:00",
+      "source": "いわき市観光サイト",
+      "sourceUrl": "https://kankou-iwaki.or.jp/event/51447",
+      "sourceGroup": "イベント",
+      "via": "tourism-event-list",
+      "note": "公式イベント情報から開催日・開催期間を自動取得。内容は公式ページで確認してください。",
+      "eventDates": [
+        {
+          "start": "2026-01-11",
+          "end": "2026-01-11"
+        },
+        {
+          "start": "2026-12-19",
+          "end": "2027-01-11"
+        }
+      ],
+      "eventStart": "2026-01-11",
+      "eventEnd": "2027-01-11",
+      "eventDateConfidence": 98,
+      "eventDateSource": "いわき市観光サイト・イベント",
+      "eventDateSourceUrl": "https://kankou-iwaki.or.jp/event/51447",
+      "eventDateEvidence": "令和8年度 冬の企画展「今年の化石」 開催期間：2026年12月19日(土)～1月11日(月) 見る、見つける！冬休みはアンモナイトセンターへ！ 12月19日(土)～1月11日(月)までの期間中、いわき市アンモナイトセンターでは、令和8年度冬の企画展「今年の化石」を開催いたします",
+      "eventDateMethod": "tourism-event-list",
+      "eventDateCheckedAt": "2026-12-21T03:50:04+09:00",
+      "relatedSources": [],
+      "coverageCount": 1,
+      "priorityScore": 41,
+      "isBreaking": false,
+      "isOpeningClosing": false,
+      "eventDateLabel": "1月11日・2026年12月19日〜2027年1月11日",
+      "isWeekendEvent": true,
+      "detailPath": "news/ee29f86e230d22f61a.html",
+      "weekendRankScore": 0,
+      "weekendEventGroup": "long-running",
+      "weekendRankLabel": "長期開催・企画展",
+      "weekendRankReasons": [
+        "公式日程"
+      ],
+      "isLongRunningEvent": true
+    },
+    {
+      "id": "fe2999452cd59495da",
+      "title": "開催期間：2026年12月23日(水)～12月25日(金) いわき市立草野心平記念文学館にて ベートーヴェン鑑賞 12月23日(水)～12月25日(金)までの期間中、いわき市立草野心平記念文学館にて 「粟津則雄コレクション レコードコンサート」が開催されます。 元館長・粟津則雄氏のコレクションレコードでベートーヴェン…",
+      "summary": "いわき市観光サイト・イベントに掲載されたイベント情報です。開催日：12月23日〜25日。詳細は公式ページでご確認ください。",
+      "category": "イベント",
+      "area": "全市",
+      "publishedAt": "2026-12-21T03:50:04+09:00",
+      "source": "いわき市観光サイト",
+      "sourceUrl": "https://kankou-iwaki.or.jp/event/52476",
+      "sourceGroup": "イベント",
+      "via": "tourism-event-list",
+      "note": "公式イベント情報から開催日・開催期間を自動取得。内容は公式ページで確認してください。",
+      "eventDates": [
+        {
+          "start": "2026-12-23",
+          "end": "2026-12-25"
+        }
+      ],
+      "eventStart": "2026-12-23",
+      "eventEnd": "2026-12-25",
+      "eventDateConfidence": 98,
+      "eventDateSource": "いわき市観光サイト・イベント",
+      "eventDateSourceUrl": "https://kankou-iwaki.or.jp/event/52476",
+      "eventDateEvidence": "粟津則雄コレクション レコードコンサート 開催期間：2026年12月23日(水)～12月25日(金) いわき市立草野心平記念文学館にて ベートーヴェン鑑賞 12月23日(水)～12月25日(金)までの期間中、いわき市立草野心平記念文学館にて 「粟津則雄コレクション レコードコンサート」が開催されます",
+      "eventDateMethod": "tourism-event-list",
+      "eventDateCheckedAt": "2026-12-21T03:50:04+09:00",
+      "relatedSources": [],
+      "coverageCount": 1,
+      "priorityScore": 41,
+      "isBreaking": false,
+      "isOpeningClosing": false,
+      "eventDateLabel": "12月23日〜25日",
+      "isWeekendEvent": false,
+      "detailPath": "news/fe2999452cd59495da.html"
+    },
+    {
+      "id": "efad09c93cda532769",
+      "title": "開催期間：2026年12月19日(土)～2026年5月末予定 ふれあい体験ができるいちご園！＜体験・アクティビティ＞ ヘレナリゾートいわき内にあるヘレナストロベリー ランドは、2026年12月19日(土)よりいちご狩りがスタートいたします！ 甘くて美味しい「ゆうやけベリー」「とちおとめ」「もういっこ」「あきひめ」「紅ほっぺ」「…",
+      "summary": "いわき市観光サイト・イベントに掲載されたイベント情報です。開催日：12月19日。詳細は公式ページでご確認ください。",
+      "category": "イベント",
+      "area": "全市",
+      "publishedAt": "2026-12-21T03:50:04+09:00",
+      "source": "いわき市観光サイト",
+      "sourceUrl": "https://kankou-iwaki.or.jp/event/51003",
+      "sourceGroup": "イベント",
+      "via": "tourism-event-list",
+      "note": "公式イベント情報から開催日・開催期間を自動取得。内容は公式ページで確認してください。",
+      "eventDates": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19"
+        }
+      ],
+      "eventStart": "2026-12-19",
+      "eventEnd": "2026-12-19",
+      "eventDateConfidence": 98,
+      "eventDateSource": "いわき市観光サイト・イベント",
+      "eventDateSourceUrl": "https://kankou-iwaki.or.jp/event/51003",
+      "eventDateEvidence": "ヘレナストロベリーランド いちご狩り 開催期間：2026年12月19日(土)～2026年5月末予定 ふれあい体験ができるいちご園！＜体験・アクティビティ＞ ヘレナリゾートいわき内にあるヘレナストロベリー ランドは、2026年12月19日(土)よりいちご狩りがスタートいたします！ 甘くて美味しい「ゆうやけベリー」「とちおとめ」「もういっこ」「あきひめ」「紅ほっ",
+      "eventDateMethod": "tourism-event-list",
+      "eventDateCheckedAt": "2026-12-21T03:50:04+09:00",
+      "relatedSources": [],
+      "coverageCount": 1,
+      "priorityScore": 41,
+      "isBreaking": false,
+      "isOpeningClosing": false,
+      "eventDateLabel": "12月19日",
+      "isWeekendEvent": false,
+      "detailPath": "news/efad09c93cda532769.html"
+    },
+    {
       "id": "652f4aca8d85c97be2",
       "title": "【いわき市】悲報…愛され続けた「Trattoria Luce（トラットリア ルーチェ）」が閉店まで残すところ2週間をきりました。ディナーは全日満席、ランチはまだ空きのある日も！",
       "summary": "号外NET いわき市が「【いわき市】悲報…愛され続けた「Trattoria Luce（トラットリア ルーチェ）」が閉店まで残すところ2週間をきりました。ディナーは全日満席、ランチはまだ空きのある日も！」に関する情報を公開しています。詳細は出典元でご確認ください。",
@@ -240,7 +398,7 @@
       "note": "公開RSSから自動取得。内容は必ず出典元で確認してください。",
       "relatedSources": [],
       "coverageCount": 1,
-      "priorityScore": 48,
+      "priorityScore": 40,
       "isBreaking": false,
       "isOpeningClosing": false,
       "isWeekendEvent": false,
@@ -261,7 +419,7 @@
       "note": "Google News検索RSSから見出しを自動取得。リンク先の原媒体で内容をご確認ください。",
       "relatedSources": [],
       "coverageCount": 1,
-      "priorityScore": 58,
+      "priorityScore": 50,
       "isBreaking": false,
       "isOpeningClosing": false,
       "eventDates": [
@@ -273,17 +431,8 @@
       "eventStart": "2026-12-20",
       "eventEnd": "2026-12-20",
       "eventDateLabel": "12月20日",
-      "isWeekendEvent": true,
-      "detailPath": "news/821671182a8633e1eb.html",
-      "weekendRankScore": 122,
-      "weekendEventGroup": "weekend-pick",
-      "weekendRankLabel": "今週末まで",
-      "weekendRankReasons": [
-        "単日開催",
-        "今週末スタート",
-        "今週末まで"
-      ],
-      "isLongRunningEvent": false
+      "isWeekendEvent": false,
+      "detailPath": "news/821671182a8633e1eb.html"
     },
     {
       "id": "9cfb03a32c92f432ed",
@@ -299,7 +448,7 @@
       "note": "公開RSSから自動取得。内容は必ず出典元で確認してください。",
       "relatedSources": [],
       "coverageCount": 1,
-      "priorityScore": 55,
+      "priorityScore": 47,
       "isBreaking": false,
       "isOpeningClosing": false,
       "eventDates": [
@@ -311,17 +460,8 @@
       "eventStart": "2026-12-20",
       "eventEnd": "2026-12-20",
       "eventDateLabel": "12月20日",
-      "isWeekendEvent": true,
-      "detailPath": "news/9cfb03a32c92f432ed.html",
-      "weekendRankScore": 122,
-      "weekendEventGroup": "weekend-pick",
-      "weekendRankLabel": "今週末まで",
-      "weekendRankReasons": [
-        "単日開催",
-        "今週末スタート",
-        "今週末まで"
-      ],
-      "isLongRunningEvent": false
+      "isWeekendEvent": false,
+      "detailPath": "news/9cfb03a32c92f432ed.html"
     },
     {
       "id": "e52538243e5ecce2fa",
@@ -707,7 +847,7 @@
       "summary": "福島民友新聞社が「いわき・平一中付近でクマ目撃か:福島ニュース」に関する情報を公開しています。詳細は出典元でご確認ください。",
       "category": "防災・安全",
       "area": "全市",
-      "publishedAt": "2026-12-20T08:10:23+09:00",
+      "publishedAt": "2026-12-20T07:40:00+09:00",
       "source": "福島民友新聞社",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02ZXB3YnpMRnpVV21DZWpoek56ZHlMQ1lqMExCdVRsY1RWOEhlR3d3cWo3V0ZsaGhXYVNXWDdVdDFBQkxpQmF4MnlHdkFmSHZOX2pmLWYxeDFMX0NXTmwwT1ZDZ1VRSEdM?oc=5",
       "sourceHome": "https://www.minyu-net.com",
@@ -790,23 +930,14 @@
       "eventDateEvidence": "自然体験活動＜12月イベント＞ 開催期間：2026年12月20日(日) 湯ノ岳森の工房でろうきん森の学校 12月20日(日)、湯ノ岳森の工房(旧湯の岳山荘前)にて、ろうきん森の学校「自然体験活動」が開催されます",
       "eventDateMethod": "tourism-event-list",
       "eventDateCheckedAt": "2026-12-20T23:30:56+09:00",
-      "relatedSources": [],
-      "coverageCount": 1,
-      "priorityScore": 43,
-      "isBreaking": false,
       "isOpeningClosing": false,
       "eventDateLabel": "12月20日",
-      "isWeekendEvent": true,
-      "detailPath": "news/ee038d7f618a61d7fb.html",
-      "weekendRankScore": 140,
-      "weekendEventGroup": "weekend-pick",
-      "weekendRankLabel": "今週末まで",
-      "weekendRankReasons": [
-        "単日開催",
-        "今週末スタート",
-        "今週末まで"
-      ],
-      "isLongRunningEvent": false
+      "isWeekendEvent": false,
+      "relatedSources": [],
+      "coverageCount": 1,
+      "priorityScore": 36,
+      "isBreaking": false,
+      "detailPath": "news/ee038d7f618a61d7fb.html"
     },
     {
       "id": "e75b3339636abf70bb",
@@ -833,20 +964,19 @@
       "eventDateSourceUrl": "https://kankou-iwaki.or.jp/event/52472",
       "eventDateEvidence": "いわき市立草野心平記念文学館 企画展「小川町の歴史と文化～心平のふるさと～」 開催期間：2026年12月19日(土)～2027年3月14日(日) 草野心平のふるさとである小川町にまつわる歴史と文化をご紹介 12月19日(土)～2027年3月14日(日)までの期間中、いわき市立草野心平記念文学館にて、企画展「小川町の歴史と文化～心平のふるさと」を開催します",
       "eventDateMethod": "tourism-event-list",
-      "eventDateCheckedAt": "2026-12-20T23:30:56+09:00",
+      "eventDateCheckedAt": "2026-12-21T03:50:04+09:00",
       "relatedSources": [],
       "coverageCount": 1,
-      "priorityScore": 33,
+      "priorityScore": 26,
       "isBreaking": false,
       "isOpeningClosing": false,
       "eventDateLabel": "2026年12月19日〜2027年3月14日",
       "isWeekendEvent": true,
       "detailPath": "news/e75b3339636abf70bb.html",
-      "weekendRankScore": 16,
+      "weekendRankScore": 0,
       "weekendEventGroup": "long-running",
       "weekendRankLabel": "長期開催・企画展",
       "weekendRankReasons": [
-        "今週末スタート",
         "公式日程"
       ],
       "isLongRunningEvent": true
@@ -893,23 +1023,14 @@
       "eventDateEvidence": "体験学習「めざせ！子ども落語家」講座《要事前申込》 開催期間：2026年11月22日(日)、12月20日(日)、2027年1月10日(日)、2月14日(日)、3月14日(日)※連続講座 いわき市暮らしの伝承郷 令和8年度体験学習「落語」を楽しく学ぶ講座開催！ いわき市暮らしの伝承郷にて体験学習「めざせ！子ども落語家」講座を開催いたします",
       "eventDateMethod": "tourism-event-list",
       "eventDateCheckedAt": "2026-12-20T23:30:56+09:00",
-      "relatedSources": [],
-      "coverageCount": 1,
-      "priorityScore": 43,
-      "isBreaking": false,
       "isOpeningClosing": false,
       "eventDateLabel": "2月14日・3月14日・11月22日・12月20日・1月10日",
-      "isWeekendEvent": true,
-      "detailPath": "news/782cb6462b7d045011.html",
-      "weekendRankScore": 38,
-      "weekendEventGroup": "long-running",
-      "weekendRankLabel": "長期開催・企画展",
-      "weekendRankReasons": [
-        "単日開催",
-        "公式日程",
-        "体験・催事"
-      ],
-      "isLongRunningEvent": true
+      "isWeekendEvent": false,
+      "relatedSources": [],
+      "coverageCount": 1,
+      "priorityScore": 36,
+      "isBreaking": false,
+      "detailPath": "news/782cb6462b7d045011.html"
     },
     {
       "id": "cccd755c066faa085c",
@@ -926,7 +1047,7 @@
       "note": "Google News検索RSSから見出しを自動取得。リンク先の原媒体で内容をご確認ください。",
       "relatedSources": [],
       "coverageCount": 1,
-      "priorityScore": 36,
+      "priorityScore": 29,
       "isBreaking": false,
       "isOpeningClosing": false,
       "isWeekendEvent": false,
@@ -1032,16 +1153,8 @@
       "eventStart": "2026-12-18",
       "eventEnd": "2026-12-19",
       "eventDateLabel": "12月18日〜19日",
-      "isWeekendEvent": true,
-      "detailPath": "news/00f8bd769cca48916d.html",
-      "weekendRankScore": 96,
-      "weekendEventGroup": "weekend-pick",
-      "weekendRankLabel": "今週末まで",
-      "weekendRankReasons": [
-        "週末中心",
-        "今週末まで"
-      ],
-      "isLongRunningEvent": false
+      "isWeekendEvent": false,
+      "detailPath": "news/00f8bd769cca48916d.html"
     },
     {
       "id": "48214fdf43c560f082",
@@ -1069,16 +1182,8 @@
       "eventStart": "2026-12-18",
       "eventEnd": "2026-12-19",
       "eventDateLabel": "12月18日〜19日",
-      "isWeekendEvent": true,
-      "detailPath": "news/48214fdf43c560f082.html",
-      "weekendRankScore": 96,
-      "weekendEventGroup": "weekend-pick",
-      "weekendRankLabel": "今週末まで",
-      "weekendRankReasons": [
-        "週末中心",
-        "今週末まで"
-      ],
-      "isLongRunningEvent": false
+      "isWeekendEvent": false,
+      "detailPath": "news/48214fdf43c560f082.html"
     },
     {
       "id": "f2d27c1dba8615f892",
@@ -1126,7 +1231,7 @@
       "eventDateSourceUrl": "https://kankou-iwaki.or.jp/event/52255",
       "eventDateEvidence": "ウィンターアクアマリン サンマブルーに輝く時 開催期間：2026年11月21日(土)～2027年1月11日(月・祝) アクアマリンふくしま冬のイベント 生きたサンマに会える唯一の水族館が“サンマブルー”に! 2026年11月21日(土)～2027年1月11日(月・祝)までの期間中、アクアマリンふくしまにて「ウィンターアクアマリン サンマブルーに輝く時」を開催",
       "eventDateMethod": "tourism-event-list",
-      "eventDateCheckedAt": "2026-12-20T23:30:56+09:00",
+      "eventDateCheckedAt": "2026-12-21T03:50:04+09:00",
       "relatedSources": [],
       "coverageCount": 1,
       "priorityScore": 26,
@@ -1168,7 +1273,7 @@
       "eventDateSourceUrl": "https://www.city.iwaki.lg.jp/www/contents/1659698136518/index.html",
       "eventDateEvidence": "いわき市イベントカレンダー 12月23日",
       "eventDateMethod": "city-calendar",
-      "eventDateCheckedAt": "2026-12-20T23:30:54+09:00",
+      "eventDateCheckedAt": "2026-12-21T03:50:01+09:00",
       "relatedSources": [],
       "coverageCount": 1,
       "priorityScore": 26,
@@ -1203,7 +1308,7 @@
       "eventDateSourceUrl": "https://www.city.iwaki.lg.jp/www/contents/1768978069855/index.html",
       "eventDateEvidence": "いわき市市制施行60周年記念事業「いわきデザインマンホールフォトラリー2026-第２弾-」を実施します！ 開催日： 2026年8月1日 から 2027年2月28日",
       "eventDateMethod": "city-event-list",
-      "eventDateCheckedAt": "2026-12-20T23:30:54+09:00",
+      "eventDateCheckedAt": "2026-12-21T03:50:01+09:00",
       "relatedSources": [],
       "coverageCount": 1,
       "priorityScore": 26,
@@ -1620,22 +1725,14 @@
       "eventDateEvidence": "いわき市立草野心平記念文学館 小さな企画展「小川の桜展」 開催期間：2026年11月28日(土)～12月20日(日) 小川町の桜を写真でご覧ください 11月28日(土)～12月20日(日)までの期間中、いわき市立草野心平記念文学館にて 小さな企画展「小川の桜展」が開催されます",
       "eventDateMethod": "tourism-event-list",
       "eventDateCheckedAt": "2026-12-20T23:30:56+09:00",
+      "isOpeningClosing": false,
+      "eventDateLabel": "11月28日〜12月20日",
+      "isWeekendEvent": false,
       "relatedSources": [],
       "coverageCount": 1,
       "priorityScore": 26,
       "isBreaking": false,
-      "isOpeningClosing": false,
-      "eventDateLabel": "11月28日〜12月20日",
-      "isWeekendEvent": true,
-      "detailPath": "news/5a7f7e8978f8a851e4.html",
-      "weekendRankScore": 40,
-      "weekendEventGroup": "long-running",
-      "weekendRankLabel": "長期開催・企画展",
-      "weekendRankReasons": [
-        "今週末まで",
-        "公式日程"
-      ],
-      "isLongRunningEvent": true
+      "detailPath": "news/5a7f7e8978f8a851e4.html"
     },
     {
       "id": "bb4f313364fc7e616d",
@@ -1662,7 +1759,7 @@
       "eventDateSourceUrl": "https://www.city.iwaki.lg.jp/www/contents/1789027909476/index.html",
       "eventDateEvidence": "いわきタベスケ１周年イベント「ごちそうレスキューラリー」について 開催日： 2026年10月1日 から 12月31日",
       "eventDateMethod": "city-event-list",
-      "eventDateCheckedAt": "2026-12-20T23:30:54+09:00",
+      "eventDateCheckedAt": "2026-12-21T03:50:01+09:00",
       "relatedSources": [],
       "coverageCount": 1,
       "priorityScore": 26,
@@ -1821,7 +1918,7 @@
       "eventDateSourceUrl": "https://kankou-iwaki.or.jp/event/51788",
       "eventDateEvidence": "常磐もの写真投稿キャンペーン2026 開催期間：2026年12月18日(金)～2027年1月29日(金) 今年のテーマは「どんぶり」！ 自慢の一杯が、いわきのお店のメニューになるかも!? 2026年12月18日(金)～2027年1月29日(金)の期間、いわき市の水産物「常磐もの」のおいしさと魅力を伝える「常磐もの写真投稿キャンペーン2026」が開催されます",
       "eventDateMethod": "tourism-event-list",
-      "eventDateCheckedAt": "2026-12-20T23:30:56+09:00",
+      "eventDateCheckedAt": "2026-12-21T03:50:04+09:00",
       "relatedSources": [],
       "coverageCount": 1,
       "priorityScore": 26,
@@ -2074,6 +2171,27 @@
       "detailPath": "news/8ae24e1aff71d83f30.html"
     },
     {
+      "id": "248349c339c3d84e20",
+      "title": "福島で「フラガールズ甲子園」 いわき湯本高が最優秀賞",
+      "summary": "山陽新聞が「福島で「フラガールズ甲子園」 いわき湯本高が最優秀賞」に関する情報を公開しています。詳細は出典元でご確認ください。",
+      "category": "暮らし",
+      "area": "常磐",
+      "publishedAt": "2026-12-18T17:00:00+09:00",
+      "source": "山陽新聞",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1rbURVRjNnYmhoY0xJM0lrZUp0d1lwQTRmUjQyY21IZjVlb2tHV3VYd1ZORjdveTJLdDFVTXFMb0xjUnphYU56dTRYR00teUNSUVE?oc=5",
+      "sourceHome": "https://www.sanyonews.jp",
+      "sourceGroup": "地域",
+      "via": "google-news",
+      "note": "Google News検索RSSから見出しを自動取得。リンク先の原媒体で内容をご確認ください。",
+      "relatedSources": [],
+      "coverageCount": 1,
+      "priorityScore": 33,
+      "isBreaking": false,
+      "isOpeningClosing": false,
+      "isWeekendEvent": false,
+      "detailPath": "news/248349c339c3d84e20.html"
+    },
+    {
       "id": "e7bb11326b355b89ca",
       "title": "Harmony for JAPAN 2027 in 浜通り",
       "summary": "いわき芸術文化交流館が「Harmony for JAPAN 2027 in 浜通り」に関する情報を公開しています。詳細は出典元でご確認ください。",
@@ -2116,19 +2234,25 @@
       "detailPath": "news/fcffe4069475e8dfcc.html"
     },
     {
-      "id": "ba2a3371c6509f5989",
-      "title": "いわき市アンダーパス死亡事故 事前の通行規制など対策方針 市が中間報告（ふくしまNEWS -KFBデジタル-）",
-      "summary": "Yahoo!ニュースが「いわき市アンダーパス死亡事故 事前の通行規制など対策方針 市が中間報告（ふくしまNEWS -KFBデジタル-）」に関する情報を公開しています。詳細は出典元でご確認ください。",
+      "id": "d28743ebcf96faaa49",
+      "title": "いわき市アンダーパス死亡事故 事前の通行規制など対策方針 市が中間報告",
+      "summary": "au Webポータルが「いわき市アンダーパス死亡事故 事前の通行規制など対策方針 市が中間報告」に関する情報を公開しています。詳細は出典元でご確認ください。",
       "category": "防災・安全",
       "area": "全市",
-      "publishedAt": "2026-12-18T15:54:00+09:00",
-      "source": "Yahoo!ニュース",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBsbFk1eDJvRkpKRi1FOGNTWmFPdTd1RzFpNHdPckh0ZXRLeU5zdFo2NGlWU2RGaFVxU19KSmN6TVkxbnNLYzVHVnBHamlSbEYzeW5VdkFlTTZqWWhQQkJNdVRKTzdEZFVKWTdTSEI3ZF9YbjVpZ1l1Zk1kNVpSNjA?oc=5",
-      "sourceHome": "https://news.yahoo.co.jp",
+      "publishedAt": "2026-12-18T16:05:00+09:00",
+      "source": "au Webポータル",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9OMkhEb3pITG0yOEt0NG1kdDZMckVER2tiMFlpdVNvRTFxZlM2YWpxdjg2WmJWYkpqOXJGdUVBQXlsSEpSTlVnVjVZRUVrSjNNdng2S0dpYzlsUGNoUFM1aVlOSEI4dWtDOHkxRDRB?oc=5",
+      "sourceHome": "https://article.auone.jp",
       "sourceGroup": "報道",
       "via": "google-news",
       "note": "Google News検索RSSから見出しを自動取得。リンク先の原媒体で内容をご確認ください。",
       "relatedSources": [
+        {
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBsbFk1eDJvRkpKRi1FOGNTWmFPdTd1RzFpNHdPckh0ZXRLeU5zdFo2NGlWU2RGaFVxU19KSmN6TVkxbnNLYzVHVnBHamlSbEYzeW5VdkFlTTZqWWhQQkJNdVRKTzdEZFVKWTdTSEI3ZF9YbjVpZ1l1Zk1kNVpSNjA?oc=5",
+          "publishedAt": "2026-12-18T15:54:00+09:00",
+          "via": "google-news"
+        },
         {
           "source": "KFB福島放送",
           "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9MblBqWk9kVnlTX21qbWlUaUQ4MWJFWFRERVhBWl9UQ1RsclhVWXNQTmw4UGtNVGphZkxQN1JGR1NCSTVPRFUyN2FNa21PWmVYdDBjZ2tjTlNKWUdIaVBfZEFB?oc=5",
@@ -2136,12 +2260,42 @@
           "via": "google-news"
         }
       ],
-      "coverageCount": 2,
-      "priorityScore": 75,
+      "coverageCount": 3,
+      "priorityScore": 80,
       "isBreaking": false,
       "isOpeningClosing": false,
       "isWeekendEvent": false,
-      "detailPath": "news/ba2a3371c6509f5989.html"
+      "detailPath": "news/d28743ebcf96faaa49.html"
+    },
+    {
+      "id": "90af0ab4e076d40171",
+      "title": "volume 109 / ‘2027.1.1発行",
+      "summary": "いわき芸術文化交流館が「volume 109 / ‘2027.1.1発行」に関する情報を公開しています。詳細は出典元でご確認ください。",
+      "category": "暮らし",
+      "area": "全市",
+      "publishedAt": "2026-12-18T16:00:04+09:00",
+      "source": "いわき芸術文化交流館",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8wRGZtbXhLaUVkYVZMcV9CemxTR3M3T1JESm1XbDdjbGxjSnpyVUFkaVNOX0ItZHd3VkltTTg3a1YzS0RFQnNjX3FKX1JEUGMyeG55R1BvcGo4VzcyOXUxdm9kSTBkQQ?oc=5",
+      "sourceHome": "https://iwaki-alios.jp",
+      "sourceGroup": "地域団体",
+      "via": "google-news",
+      "note": "Google News検索RSSから見出しを自動取得。リンク先の原媒体で内容をご確認ください。",
+      "relatedSources": [],
+      "coverageCount": 1,
+      "priorityScore": 33,
+      "isBreaking": false,
+      "isOpeningClosing": false,
+      "eventDates": [
+        {
+          "start": "2026-01-01",
+          "end": "2026-01-01"
+        }
+      ],
+      "eventStart": "2026-01-01",
+      "eventEnd": "2026-01-01",
+      "eventDateLabel": "1月1日",
+      "isWeekendEvent": false,
+      "detailPath": "news/90af0ab4e076d40171.html"
     },
     {
       "id": "ab430c11f562ff731b",
@@ -2412,15 +2566,7 @@
       "eventDateMethod": "article-body",
       "isOpeningClosing": false,
       "eventDateLabel": "1月16日・4月21日・7月20日・7月22日・9月27日・9月29日・10月10日・10月31日・11月14日・12月19日・1月17日",
-      "isWeekendEvent": true,
-      "weekendRankScore": 20,
-      "weekendEventGroup": "long-running",
-      "weekendRankLabel": "長期開催・企画展",
-      "weekendRankReasons": [
-        "単日開催",
-        "公式日程"
-      ],
-      "isLongRunningEvent": true,
+      "isWeekendEvent": false,
       "relatedSources": [],
       "coverageCount": 1,
       "priorityScore": 26,
@@ -2623,7 +2769,7 @@
       "note": "Google News検索RSSから見出しを自動取得。リンク先の原媒体で内容をご確認ください。",
       "relatedSources": [],
       "coverageCount": 1,
-      "priorityScore": 19,
+      "priorityScore": 14,
       "isBreaking": false,
       "isOpeningClosing": false,
       "isWeekendEvent": false,
@@ -2641,7 +2787,7 @@
       "sourceGroup": "行政",
       "via": "direct-rss",
       "note": "公開RSSから自動取得。内容は必ず出典元で確認してください。",
-      "eventDateCheckedAt": "2026-12-20T23:30:57+09:00",
+      "eventDateCheckedAt": "2026-12-21T03:50:04+09:00",
       "eventDateCheckOk": true,
       "eventDates": [
         {
@@ -2658,7 +2804,7 @@
       "eventDateMethod": "article-body",
       "relatedSources": [],
       "coverageCount": 1,
-      "priorityScore": 37,
+      "priorityScore": 32,
       "isBreaking": false,
       "isOpeningClosing": false,
       "eventDateLabel": "1月30日",
@@ -2679,7 +2825,7 @@
       "note": "公開RSSから自動取得。内容は必ず出典元で確認してください。",
       "relatedSources": [],
       "coverageCount": 1,
-      "priorityScore": 40,
+      "priorityScore": 35,
       "isBreaking": false,
       "isOpeningClosing": false,
       "isWeekendEvent": false,
@@ -2699,7 +2845,7 @@
       "note": "公開RSSから自動取得。内容は必ず出典元で確認してください。",
       "relatedSources": [],
       "coverageCount": 1,
-      "priorityScore": 40,
+      "priorityScore": 35,
       "isBreaking": false,
       "isOpeningClosing": false,
       "isWeekendEvent": false,
@@ -2719,7 +2865,7 @@
       "note": "公開RSSから自動取得。内容は必ず出典元で確認してください。",
       "relatedSources": [],
       "coverageCount": 1,
-      "priorityScore": 40,
+      "priorityScore": 35,
       "isBreaking": false,
       "isOpeningClosing": false,
       "isWeekendEvent": false,
@@ -2739,7 +2885,7 @@
       "note": "公開RSSから自動取得。内容は必ず出典元で確認してください。",
       "relatedSources": [],
       "coverageCount": 1,
-      "priorityScore": 40,
+      "priorityScore": 35,
       "isBreaking": false,
       "isOpeningClosing": false,
       "isWeekendEvent": false,
@@ -2759,7 +2905,7 @@
       "note": "公開RSSから自動取得。内容は必ず出典元で確認してください。",
       "relatedSources": [],
       "coverageCount": 1,
-      "priorityScore": 40,
+      "priorityScore": 35,
       "isBreaking": false,
       "isOpeningClosing": false,
       "isWeekendEvent": false,
@@ -2779,7 +2925,7 @@
       "note": "公開RSSから自動取得。内容は必ず出典元で確認してください。",
       "relatedSources": [],
       "coverageCount": 1,
-      "priorityScore": 40,
+      "priorityScore": 35,
       "isBreaking": false,
       "isOpeningClosing": false,
       "isWeekendEvent": false,
@@ -2799,7 +2945,7 @@
       "note": "公開RSSから自動取得。内容は必ず出典元で確認してください。",
       "relatedSources": [],
       "coverageCount": 1,
-      "priorityScore": 33,
+      "priorityScore": 28,
       "isBreaking": false,
       "isOpeningClosing": false,
       "isWeekendEvent": false,
@@ -2821,7 +2967,7 @@
       "isWeekendEvent": false,
       "relatedSources": [],
       "coverageCount": 1,
-      "priorityScore": 33,
+      "priorityScore": 28,
       "isBreaking": false,
       "detailPath": "news/91b9ce2123f6719182.html"
     },
@@ -2850,7 +2996,7 @@
       "isWeekendEvent": false,
       "relatedSources": [],
       "coverageCount": 1,
-      "priorityScore": 33,
+      "priorityScore": 28,
       "isBreaking": false,
       "detailPath": "news/38b65b90ca5fc7e3b0.html"
     },
@@ -2913,10 +3059,16 @@
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9oOFNfeDl4cFVXSmxUaVJHMnc4YWNRdjUwdzhKTFZ1YWxHcmhFYVA5V3ZadkI4Q0UzMGtzSW5QWjhTYVdsMTZ3RDVkS2ZfUQ?oc=5",
           "publishedAt": "2026-12-17T19:25:00+09:00",
           "via": "google-news"
+        },
+        {
+          "source": "FTV 福島テレビ",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE80QnhWOVk2N0xyaUNsYnd5cHlybTVZVExRS2E4WWE0VEJWaUtUU0JpMGJWVnItS3p1R055Ul9HWGxpRmMyaWtmeWlLb1pLdXZxaEJuM3Rfa2w1UXl3UHZTdzRIMlpSRVBsMnpHb2E1S1libjBpZUtSSGpR?oc=5",
+          "publishedAt": "2026-12-17T19:25:00+09:00",
+          "via": "google-news"
         }
       ],
-      "coverageCount": 4,
-      "priorityScore": 43,
+      "coverageCount": 5,
+      "priorityScore": 48,
       "isBreaking": false,
       "isOpeningClosing": false,
       "isWeekendEvent": false,
@@ -2935,8 +3087,6 @@
       "sourceGroup": "報道",
       "via": "google-news",
       "note": "Google News検索RSSから見出しを自動取得。リンク先の原媒体で内容をご確認ください。",
-      "isOpeningClosing": false,
-      "isWeekendEvent": false,
       "relatedSources": [
         {
           "source": "Yahoo!ニュース",
@@ -2960,6 +3110,8 @@
       "coverageCount": 4,
       "priorityScore": 29,
       "isBreaking": false,
+      "isOpeningClosing": false,
+      "isWeekendEvent": false,
       "detailPath": "news/651ac070b96b211cb2.html"
     },
     {
@@ -2988,22 +3140,14 @@
       "eventDateEvidence": "いわき市立草野心平記念文学館 小さな企画展「心平が愛でた冬の花」 開催期間：2026年10月31日(土)～12月20日(日) 草野心平の作品に書かれた四季の植物たちをご紹介します 10月31日(土)～12月20日(日)までの期間中、いわき市立草野心平記念文学館にて、小さな企画展「心平が愛でた冬の花」が開催されます",
       "eventDateMethod": "tourism-event-list",
       "eventDateCheckedAt": "2026-12-20T23:30:56+09:00",
+      "isOpeningClosing": false,
+      "eventDateLabel": "10月31日〜12月20日",
+      "isWeekendEvent": false,
       "relatedSources": [],
       "coverageCount": 1,
       "priorityScore": 21,
       "isBreaking": false,
-      "isOpeningClosing": false,
-      "eventDateLabel": "10月31日〜12月20日",
-      "isWeekendEvent": true,
-      "detailPath": "news/5891355d4fd669563c.html",
-      "weekendRankScore": 30,
-      "weekendEventGroup": "long-running",
-      "weekendRankLabel": "長期開催・企画展",
-      "weekendRankReasons": [
-        "今週末まで",
-        "公式日程"
-      ],
-      "isLongRunningEvent": true
+      "detailPath": "news/5891355d4fd669563c.html"
     },
     {
       "id": "62b5303873270c311e",
@@ -3030,7 +3174,7 @@
       "eventDateSourceUrl": "https://kankou-iwaki.or.jp/event/50561",
       "eventDateEvidence": "令和8年 10～12月催しのご案内《一部事前申込制》 開催期間：2026年10月～12月( 第2回企画展 「いわきの弥生土器 」は11月まで) いわき市考古資料館 体験学習会・考古資料館まつり・企画展・考古資料館講座 10月から12月まで、いわき市考古資料館において、体験学習会「まが玉・土器・土偶・はにわづくり」、企画展「いわきの弥生土器」の展示説明会、考古",
       "eventDateMethod": "tourism-event-list",
-      "eventDateCheckedAt": "2026-12-20T23:30:56+09:00",
+      "eventDateCheckedAt": "2026-12-21T03:50:04+09:00",
       "relatedSources": [],
       "coverageCount": 1,
       "priorityScore": 21,
@@ -3065,7 +3209,7 @@
       "eventDateSourceUrl": "https://kankou-iwaki.or.jp/event/52477",
       "eventDateEvidence": "いわき市立草野心平記念文学館「12月・冬休みの催し」 開催期間：2026年12月5日(土)～2027年1月7日(木) 草野心平記念文学館にて様々なイベント開催！！ いわき市立草野心平記念文学館では12月・冬休み期間中、クリスマスえほんコンサート、お楽しみクラフトワークショップ、クリスマスゴスペルコンサートなど、冬休み・クリスマスにぴったりの催し物がございます",
       "eventDateMethod": "tourism-event-list",
-      "eventDateCheckedAt": "2026-12-20T23:30:56+09:00",
+      "eventDateCheckedAt": "2026-12-21T03:50:04+09:00",
       "relatedSources": [],
       "coverageCount": 1,
       "priorityScore": 21,
@@ -3108,7 +3252,7 @@
       "eventDateSourceUrl": "https://kankou-iwaki.or.jp/event/52357",
       "eventDateEvidence": "企画展「サンマの学校」 開催期間：2026年7月15日(水)～2027年1月11日(月・祝) 【世界唯一】生きたサンマを展示するアクアマリンふくしまが贈る“世界一サンマづくし”の夏！7月15日開校！ 7月15日(水)～2027年1月11日(月・祝)までの期間中、アクアマリンふくしまにて、日本の食卓でおなじみの“サンマ”をテーマにした企画展「サンマの学校」を開",
       "eventDateMethod": "tourism-event-list",
-      "eventDateCheckedAt": "2026-12-20T23:30:56+09:00",
+      "eventDateCheckedAt": "2026-12-21T03:50:04+09:00",
       "relatedSources": [],
       "coverageCount": 1,
       "priorityScore": 31,
@@ -3150,7 +3294,7 @@
       "eventDateSourceUrl": "https://kankou-iwaki.or.jp/event/52282",
       "eventDateEvidence": "いわきデザインマンホールフォトラリー2026 第2弾 開催期間：2026年8月1日(土)～2027年2月28日(日) 【いわき市市制施行60周年記念事業】見つけて、撮って、応募して 思い出に残そう！！ 8月1日(土)～2027年2月28日(日)までの期間中、「いわきデザインマンホールフォトラリー2026 第2弾」を開催いたします",
       "eventDateMethod": "tourism-event-list",
-      "eventDateCheckedAt": "2026-12-20T23:30:56+09:00",
+      "eventDateCheckedAt": "2026-12-21T03:50:04+09:00",
       "relatedSources": [],
       "coverageCount": 1,
       "priorityScore": 21,
@@ -3192,22 +3336,22 @@
       "eventDateSourceUrl": "https://kankou-iwaki.or.jp/event/52489",
       "eventDateEvidence": "NHK×震災伝承施設 番組展示 開催期間：2026年12月1日(火)～2027年3月31日(水) いわき震災伝承みらい館 映像による震災伝承 12月1日より、いわき震災伝承みらい館にて「NHK×震災伝承施設 番組展示」が開催されていま NHK仙台放送局が防災や震災伝承の取り組みの一つとして「NHKが過去に放送した震災関連の番組・コンテンツを、震災伝承… RE",
       "eventDateMethod": "tourism-event-list",
-      "eventDateCheckedAt": "2026-12-18T20:38:41+09:00",
+      "eventDateCheckedAt": "2026-12-21T03:50:04+09:00",
+      "relatedSources": [],
+      "coverageCount": 1,
+      "priorityScore": 21,
+      "isBreaking": false,
       "isOpeningClosing": false,
       "eventDateLabel": "2026年12月1日〜2027年3月31日",
       "isWeekendEvent": true,
+      "detailPath": "news/70fac58c2ba1d57fd4.html",
       "weekendRankScore": 0,
       "weekendEventGroup": "long-running",
       "weekendRankLabel": "長期開催・企画展",
       "weekendRankReasons": [
         "公式日程"
       ],
-      "isLongRunningEvent": true,
-      "relatedSources": [],
-      "coverageCount": 1,
-      "priorityScore": 21,
-      "isBreaking": false,
-      "detailPath": "news/70fac58c2ba1d57fd4.html"
+      "isLongRunningEvent": true
     },
     {
       "id": "27b03b65bc43acd74b",
@@ -3280,12 +3424,12 @@
       "sourceGroup": "イベント",
       "via": "google-news",
       "note": "Google News検索RSSから見出しを自動取得。リンク先の原媒体で内容をご確認ください。",
+      "isOpeningClosing": false,
+      "isWeekendEvent": false,
       "relatedSources": [],
       "coverageCount": 1,
       "priorityScore": 14,
       "isBreaking": false,
-      "isOpeningClosing": false,
-      "isWeekendEvent": false,
       "detailPath": "news/61adbfb39a8a5eca09.html"
     },
     {
@@ -3458,6 +3602,27 @@
       "isOpeningClosing": false,
       "isWeekendEvent": false,
       "detailPath": "news/e9c3f89077c6464659.html"
+    },
+    {
+      "id": "674c11aba6a78d6e00",
+      "title": "【窃盗容疑で逮捕】いわき市",
+      "summary": "福島民報デジタルが「【窃盗容疑で逮捕】いわき市」に関する情報を公開しています。詳細は出典元でご確認ください。",
+      "category": "暮らし",
+      "area": "全市",
+      "publishedAt": "2026-12-17T15:37:00+09:00",
+      "source": "福島民報デジタル",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5sVENSTmdHUnZnZHFoTXZwdmM0RUlhaHlYS215YXhUQW5FYWV3YWtya1lBQUtuRkRhQVZxLUhkMzBLblJ0d1hSYzlHYmFLM1E?oc=5",
+      "sourceHome": "https://www.minpo.jp",
+      "sourceGroup": "報道",
+      "via": "google-news",
+      "note": "Google News検索RSSから見出しを自動取得。リンク先の原媒体で内容をご確認ください。",
+      "relatedSources": [],
+      "coverageCount": 1,
+      "priorityScore": 28,
+      "isBreaking": false,
+      "isOpeningClosing": false,
+      "isWeekendEvent": false,
+      "detailPath": "news/674c11aba6a78d6e00.html"
     },
     {
       "id": "fe0268b086d00f9b16",
@@ -3755,27 +3920,6 @@
       "detailPath": "news/cd030266fad3213d38.html"
     },
     {
-      "id": "674c11aba6a78d6e00",
-      "title": "【窃盗容疑で逮捕】いわき市",
-      "summary": "福島民報デジタルが「【窃盗容疑で逮捕】いわき市」に関する情報を公開しています。詳細は出典元でご確認ください。",
-      "category": "暮らし",
-      "area": "全市",
-      "publishedAt": "2026-12-17T09:00:00+09:00",
-      "source": "福島民報デジタル",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5sVENSTmdHUnZnZHFoTXZwdmM0RUlhaHlYS215YXhUQW5FYWV3YWtya1lBQUtuRkRhQVZxLUhkMzBLblJ0d1hSYzlHYmFLM1E?oc=5",
-      "sourceHome": "https://www.minpo.jp",
-      "sourceGroup": "報道",
-      "via": "google-news",
-      "note": "Google News検索RSSから見出しを自動取得。リンク先の原媒体で内容をご確認ください。",
-      "relatedSources": [],
-      "coverageCount": 1,
-      "priorityScore": 28,
-      "isBreaking": false,
-      "isOpeningClosing": false,
-      "isWeekendEvent": false,
-      "detailPath": "news/674c11aba6a78d6e00.html"
-    },
-    {
       "id": "6a1efb837daadeb3b1",
       "title": "「2027 いわき市合同企業説明会」を開催します！",
       "summary": "いわき市から「「2027 いわき市合同企業説明会」を開催します！」に関する新着情報が公開されました。詳しくは公式情報をご確認ください。",
@@ -3787,7 +3931,7 @@
       "sourceGroup": "行政",
       "via": "direct-rss",
       "note": "公開RSSから自動取得。内容は必ず出典元で確認してください。",
-      "eventDateCheckedAt": "2026-12-20T23:30:57+09:00",
+      "eventDateCheckedAt": "2026-12-21T03:50:04+09:00",
       "eventDateCheckOk": true,
       "eventDates": [
         {
@@ -3902,7 +4046,7 @@
       "eventDateSourceUrl": "https://kankou-iwaki.or.jp/event/50847",
       "eventDateEvidence": "いわき市暮らしの伝承郷 2026年12月・2027年1月の行事案内 開催期間：2026年12月1日(月)～2027年2月28日(日) いわき市暮らしの伝承郷 行事や体験学習のご案内 いわき市暮らしの伝承郷では、毎月様々な行事や体験学習を開催しています",
       "eventDateMethod": "tourism-event-list",
-      "eventDateCheckedAt": "2026-12-20T23:30:56+09:00",
+      "eventDateCheckedAt": "2026-12-21T03:50:04+09:00",
       "relatedSources": [],
       "coverageCount": 1,
       "priorityScore": 21,
@@ -4191,7 +4335,7 @@
       "eventDateSourceUrl": "https://kankou-iwaki.or.jp/event/52488",
       "eventDateEvidence": "令和9年干支展～未～あなたの羊歯(シダ)ない世界 開催期間：2026年12月5日(土) ～2027年1月31日(日) 未(ひつじ)年に、知っているようで知らない「羊歯(シダ)」の世界をのぞいてみませんか？ アクアマリンふくしまにて、あなたの知らないシダの世界を紹介します！ 12月5日(土) ～2027年1月31日(日)までの期間中、アクアマリンふくしまにて、",
       "eventDateMethod": "tourism-event-list",
-      "eventDateCheckedAt": "2026-12-20T23:30:56+09:00",
+      "eventDateCheckedAt": "2026-12-21T03:50:04+09:00",
       "relatedSources": [],
       "coverageCount": 1,
       "priorityScore": 21,
@@ -4360,12 +4504,12 @@
       "sourceGroup": "報道",
       "via": "google-news",
       "note": "Google News検索RSSから見出しを自動取得。リンク先の原媒体で内容をご確認ください。",
+      "isOpeningClosing": false,
+      "isWeekendEvent": false,
       "relatedSources": [],
       "coverageCount": 1,
       "priorityScore": 28,
       "isBreaking": false,
-      "isOpeningClosing": false,
-      "isWeekendEvent": false,
       "detailPath": "news/af9a4a7b07bc2fcc82.html"
     },
     {
@@ -4442,8 +4586,6 @@
       "sourceGroup": "報道",
       "via": "google-news",
       "note": "Google News検索RSSから見出しを自動取得。リンク先の原媒体で内容をご確認ください。",
-      "isOpeningClosing": false,
-      "isWeekendEvent": false,
       "relatedSources": [
         {
           "source": "TBS NEWS DIG",
@@ -4455,6 +4597,8 @@
       "coverageCount": 2,
       "priorityScore": 19,
       "isBreaking": false,
+      "isOpeningClosing": false,
+      "isWeekendEvent": false,
       "detailPath": "news/57e41073e52d5862d3.html"
     },
     {
@@ -4506,22 +4650,22 @@
       "eventDateSourceUrl": "https://kankou-iwaki.or.jp/event/52059",
       "eventDateEvidence": "令和8年度第3回企画展「いわきの弥生遺跡」 開催期間：2026年11月28日(土)～2027年3月28日(日) いわき市考古資料館企画展 弥生時代のいわきを知る 11月28日(土)～3月28日(日)までの期間中、いわき市考古資料館にて、第3回企画展「いわきの弥生遺跡」を開催いたします",
       "eventDateMethod": "tourism-event-list",
-      "eventDateCheckedAt": "2026-12-18T20:38:41+09:00",
+      "eventDateCheckedAt": "2026-12-21T03:50:04+09:00",
+      "relatedSources": [],
+      "coverageCount": 1,
+      "priorityScore": 21,
+      "isBreaking": false,
       "isOpeningClosing": false,
       "eventDateLabel": "3月28日・2026年11月28日〜2027年3月28日",
       "isWeekendEvent": true,
+      "detailPath": "news/4abf93018e38db8687.html",
       "weekendRankScore": 0,
       "weekendEventGroup": "long-running",
       "weekendRankLabel": "長期開催・企画展",
       "weekendRankReasons": [
         "公式日程"
       ],
-      "isLongRunningEvent": true,
-      "relatedSources": [],
-      "coverageCount": 1,
-      "priorityScore": 21,
-      "isBreaking": false,
-      "detailPath": "news/4abf93018e38db8687.html"
+      "isLongRunningEvent": true
     },
     {
       "id": "7f5f656fe5be4a675f",
@@ -4548,22 +4692,22 @@
       "eventDateSourceUrl": "https://kankou-iwaki.or.jp/event/52473",
       "eventDateEvidence": "むかしのなこそ写真展 開催期間：2026年11月28日(土)～2027年3月31日(水) いわき市勿来関文学歴史館 令和8年度企画展 開催 2026年11月28日(土)～2027年3月31日(水)の期間中、いわき市勿来関文学歴史館にて「むかしのなこそ写真展」が開催されます",
       "eventDateMethod": "tourism-event-list",
-      "eventDateCheckedAt": "2026-12-18T20:38:41+09:00",
+      "eventDateCheckedAt": "2026-12-21T03:50:04+09:00",
+      "relatedSources": [],
+      "coverageCount": 1,
+      "priorityScore": 21,
+      "isBreaking": false,
       "isOpeningClosing": false,
       "eventDateLabel": "2026年11月28日〜2027年3月31日",
       "isWeekendEvent": true,
+      "detailPath": "news/7f5f656fe5be4a675f.html",
       "weekendRankScore": 0,
       "weekendEventGroup": "long-running",
       "weekendRankLabel": "長期開催・企画展",
       "weekendRankReasons": [
         "公式日程"
       ],
-      "isLongRunningEvent": true,
-      "relatedSources": [],
-      "coverageCount": 1,
-      "priorityScore": 21,
-      "isBreaking": false,
-      "detailPath": "news/7f5f656fe5be4a675f.html"
+      "isLongRunningEvent": true
     },
     {
       "id": "fcc626a657adf01bea",
@@ -4593,16 +4737,7 @@
       "eventDateCheckedAt": "2026-12-19T20:00:48+09:00",
       "isOpeningClosing": false,
       "eventDateLabel": "12月19日",
-      "isWeekendEvent": true,
-      "weekendRankScore": 130,
-      "weekendEventGroup": "weekend-pick",
-      "weekendRankLabel": "今週末まで",
-      "weekendRankReasons": [
-        "単日開催",
-        "今週末スタート",
-        "今週末まで"
-      ],
-      "isLongRunningEvent": false,
+      "isWeekendEvent": false,
       "relatedSources": [],
       "coverageCount": 1,
       "priorityScore": 21,
@@ -5316,17 +5451,6 @@
       "sourceGroup": "報道",
       "via": "google-news",
       "note": "Google News検索RSSから見出しを自動取得。リンク先の原媒体で内容をご確認ください。",
-      "isOpeningClosing": false,
-      "isWeekendEvent": false,
-      "eventDates": [
-        {
-          "start": "2026-12-14",
-          "end": "2026-12-14"
-        }
-      ],
-      "eventStart": "2026-12-14",
-      "eventEnd": "2026-12-14",
-      "eventDateLabel": "12月14日",
       "relatedSources": [
         {
           "source": "日テレNEWS NNN",
@@ -5344,6 +5468,17 @@
       "coverageCount": 3,
       "priorityScore": 75,
       "isBreaking": false,
+      "isOpeningClosing": false,
+      "eventDates": [
+        {
+          "start": "2026-12-14",
+          "end": "2026-12-14"
+        }
+      ],
+      "eventStart": "2026-12-14",
+      "eventEnd": "2026-12-14",
+      "eventDateLabel": "12月14日",
+      "isWeekendEvent": false,
       "detailPath": "news/aa6c20bb09f4bb56f1.html"
     },
     {
@@ -5505,6 +5640,27 @@
       "priorityScore": 28,
       "isBreaking": false,
       "detailPath": "news/101255f362b952cc2f.html"
+    },
+    {
+      "id": "d6d8ca2adf0452f3fb",
+      "title": "不当労働行為で申し立て 市内グループホーム運営会社に いわき自由労働組合",
+      "summary": "47NEWSが「不当労働行為で申し立て 市内グループホーム運営会社に いわき自由労働組合」に関する情報を公開しています。詳細は出典元でご確認ください。",
+      "category": "暮らし",
+      "area": "全市",
+      "publishedAt": "2026-12-15T11:00:00+09:00",
+      "source": "47NEWS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE13ZHlzdzFkSm5kd0NRUXlTWjZPRzRJdjl6YlBiR0NYa2VlOWhIXy1rX2tlYmVhaTJhZ3pOb3N5T3VJM1JRZVM5SDJYSQ?oc=5",
+      "sourceHome": "https://www.47news.jp",
+      "sourceGroup": "報道",
+      "via": "google-news",
+      "note": "Google News検索RSSから見出しを自動取得。リンク先の原媒体で内容をご確認ください。",
+      "relatedSources": [],
+      "coverageCount": 1,
+      "priorityScore": 28,
+      "isBreaking": false,
+      "isOpeningClosing": false,
+      "isWeekendEvent": false,
+      "detailPath": "news/d6d8ca2adf0452f3fb.html"
     },
     {
       "id": "d2f3e7eb1d5107beab",
@@ -5855,7 +6011,7 @@
       "eventDateSourceUrl": "https://kankou-iwaki.or.jp/event/51684",
       "eventDateEvidence": "ONAHAMA WINTER GLASS 2026 開催期間：2026年12月5日(土) ～2027年1月11日(月祝) みんなが見つけた“小名浜” がステンドグラス風に輝く、冬のプロジェクションマッピング 12月5日(土)～2027年1月11日(月祝)、イオンモールいわき小名浜にて、「ONAHAMA Winter Glass 2026」が開催されます",
       "eventDateMethod": "tourism-event-list",
-      "eventDateCheckedAt": "2026-12-20T23:30:56+09:00",
+      "eventDateCheckedAt": "2026-12-21T03:50:04+09:00",
       "relatedSources": [],
       "coverageCount": 1,
       "priorityScore": 21,
@@ -5897,7 +6053,7 @@
       "eventDateSourceUrl": "https://kankou-iwaki.or.jp/event/52241",
       "eventDateEvidence": "企画展「炭鉱の終わり―常磐炭礦 西部礦閉山50年―」 開催期間：2026年11月7日(土)～2027年2月14日(日) いわき市石炭・化石館ほるる 常磐炭礦完全閉山50年・市制施行60周年記念企画展 11月7日(土)～2027年2月14日(日)まで、いわき市石炭・化石館ほるるにて、企画展「炭鉱の終わり―常磐炭礦 西部礦閉山50年―」を開催します",
       "eventDateMethod": "tourism-event-list",
-      "eventDateCheckedAt": "2026-12-20T23:30:56+09:00",
+      "eventDateCheckedAt": "2026-12-21T03:50:04+09:00",
       "relatedSources": [],
       "coverageCount": 1,
       "priorityScore": 21,
@@ -5939,7 +6095,7 @@
       "eventDateSourceUrl": "https://kankou-iwaki.or.jp/event/52471",
       "eventDateEvidence": "令和8年度第2回企画展「藁といわき」 開催期間：2026年11月28日(土)～2027年2月28日(日) いわき市暮らしの伝承郷企画展 生活と信仰の両面から当時を読み解きます 11月28日(土)～令和9年2月28日(日)までの期間中、いわき市暮らしの伝承郷にて、第2回企画展「藁といわき」が開催されます",
       "eventDateMethod": "tourism-event-list",
-      "eventDateCheckedAt": "2026-12-20T23:30:56+09:00",
+      "eventDateCheckedAt": "2026-12-21T03:50:04+09:00",
       "relatedSources": [],
       "coverageCount": 1,
       "priorityScore": 21,
@@ -5982,22 +6138,14 @@
       "eventDateEvidence": "第56回いわき市民美術展覧会 開催期間：2026年11月13日(金)～11月22日(日)、11月27日(金)～12月6日(日)、12月11日(金)～12月20日(日) いわき市立美術館にて市美展開催！！ 11月13日(金)から12月20日(日)までの期間中、いわき市立美術館にて「第56回いわき市民美術展覧会」を開催いたします",
       "eventDateMethod": "tourism-event-list",
       "eventDateCheckedAt": "2026-12-20T23:30:56+09:00",
+      "isOpeningClosing": false,
+      "eventDateLabel": "11月13日〜12月20日",
+      "isWeekendEvent": false,
       "relatedSources": [],
       "coverageCount": 1,
       "priorityScore": 21,
       "isBreaking": false,
-      "isOpeningClosing": false,
-      "eventDateLabel": "11月13日〜12月20日",
-      "isWeekendEvent": true,
-      "detailPath": "news/94117170a746b6d4ac.html",
-      "weekendRankScore": 30,
-      "weekendEventGroup": "long-running",
-      "weekendRankLabel": "長期開催・企画展",
-      "weekendRankReasons": [
-        "今週末まで",
-        "公式日程"
-      ],
-      "isLongRunningEvent": true
+      "detailPath": "news/94117170a746b6d4ac.html"
     },
     {
       "id": "80afa6ee134f18dab9",
@@ -6396,260 +6544,17 @@
       "isOpeningClosing": true,
       "isWeekendEvent": false,
       "detailPath": "news/974643deb2274f2cc3.html"
-    },
-    {
-      "id": "dd4c02ececfcac58f3",
-      "title": "一般見学できる全国16灯台のひとつ「塩屋埼灯台」資料展示室がリニューアル 美空ひばり「みだれ髪」の舞台 福島・いわき市",
-      "summary": "Yahoo!ニュースが「一般見学できる全国16灯台のひとつ「塩屋埼灯台」資料展示室がリニューアル 美空ひばり「みだれ髪」の舞台 福島・いわき市」に関する情報を公開しています。詳細は出典元でご確認ください。",
-      "category": "イベント",
-      "area": "全市",
-      "publishedAt": "2026-12-14T11:59:13+09:00",
-      "source": "Yahoo!ニュース",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxRUJFbVB4YzBhUU1VMkYtc2JpMUFLYVhhQjdzR2VObnlLQ0I1X1NTZjBfUnE2UV9Bd3lfUE9KTGVxcDNjazBpOC1QaFNtR1RrbDhaZUFjS2l2MW9lZGRFVlpKYk94aDM4ZGJ5SGJEMDQwcWFpR1E0cnY4TU5PTkk?oc=5",
-      "sourceHome": "https://news.yahoo.co.jp",
-      "sourceGroup": "開店・閉店",
-      "via": "google-news",
-      "note": "Google News検索RSSから見出しを自動取得。リンク先の原媒体で内容をご確認ください。",
-      "relatedSources": [
-        {
-          "source": "TBS NEWS DIG",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5raVVXMzBTeFd6bTVGWDJnTnRKS3Brajk4RXN3X0hjZ1FZSHlvLUZuQVJsQnhuWDlBVnNaSS1sZWhBREFnQkcyTTQwaEt5WWNWMDlDUk5MV0tuWU11cUpJQ1FaQzNpQms?oc=5",
-          "publishedAt": "2026-12-14T11:58:00+09:00",
-          "via": "google-news"
-        }
-      ],
-      "coverageCount": 2,
-      "priorityScore": 19,
-      "isBreaking": false,
-      "isOpeningClosing": false,
-      "isWeekendEvent": false,
-      "detailPath": "news/dd4c02ececfcac58f3.html"
-    },
-    {
-      "id": "3d7b6b192db2c93ce5",
-      "title": "浜通りの新名物へ！地元食材を使ったラーメンお披露目 いわきFCの選手が考えた名前で「推し麺総選挙」も 福島県",
-      "summary": "日テレNEWS NNNが「浜通りの新名物へ！地元食材を使ったラーメンお披露目 いわきFCの選手が考えた名前で「推し麺総選挙」も 福島県」に関する情報を公開しています。詳細は出典元でご確認ください。",
-      "category": "スポーツ",
-      "area": "全市",
-      "publishedAt": "2026-12-14T11:58:00+09:00",
-      "source": "日テレNEWS NNN",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNd0VINTEwVi0zNUlNaFZ1ZzJQdC1QOHdBbXBMQy1MWjA0emdpVUJXZE5EY283bVRGSnh3NXlTcWFHVGdJZVoyZFdEdDNISlhkeTFkRkx4TnEtdGp4Y2R1YzdHUUZGc1hQSDhBSEFhYkUwcXZRQUZFd3ZGUzRBd1VyNnladEZQQlU?oc=5",
-      "sourceHome": "https://news.ntv.co.jp",
-      "sourceGroup": "報道",
-      "via": "google-news",
-      "note": "Google News検索RSSから見出しを自動取得。リンク先の原媒体で内容をご確認ください。",
-      "relatedSources": [
-        {
-          "source": "Yahoo!ニュース",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBiME53b0M5X090NXg4MUgwU2E4cEZNNXFEWVFleGZ1dTREYjZibTV6bUJILW1KdDRvcGd1emY1VDQ0bWNiM0R4M2p2NWlScGpuVWtDOEZpckxXM2N3dERUWFRiaWNmd19wV0wxMmctX1NPRTRUYWtpb1drWkFKYkk?oc=5",
-          "publishedAt": "2026-12-14T10:54:00+09:00",
-          "via": "google-news"
-        },
-        {
-          "source": "Infoseek",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9OTmcyLW01NUFxMmVoMjk5RHNoeGluRk5ickZ5UmhtX2QzdXhYcW9yX0NSR1NQZDUtTmdQUHJCdUhaRkZKNy0tRVMzaUJ0VV9LSzRBcU5xX1VmRGZoWmJGaHBJQWk3Skx6SVY5ZXN30gFuQVVfeXFMT05OZzItbTU1QXEyZWgyOTlEc2h4aW5GTmJyRnlSaG1fZDN1eFhxb3JfQ1JHU1BkNS1OZ1BQckJ1SFpGRko3LS1FUzNpQnRVX0tLNEFxTnFfVWZEZmhaYkZocElBaTdKTHpJVjllc3c?oc=5",
-          "publishedAt": "2026-12-14T10:54:00+09:00",
-          "via": "google-news"
-        }
-      ],
-      "coverageCount": 3,
-      "priorityScore": 34,
-      "isBreaking": false,
-      "isOpeningClosing": false,
-      "isWeekendEvent": false,
-      "detailPath": "news/3d7b6b192db2c93ce5.html"
-    },
-    {
-      "id": "713d3860f566a884f2",
-      "title": "【いわき市】今週末は2日連続でグルメ祭り！いわきエブリアで「第5回うまいものマルシェ」＆キッチンカーが集結する「カレー味フェス」が開催されます",
-      "summary": "号外NET いわき市が「【いわき市】今週末は2日連続でグルメ祭り！いわきエブリアで「第5回うまいものマルシェ」＆キッチンカーが集結する「カレー味フェス」が開催されます」に関する情報を公開しています。詳細は出典元でご確認ください。",
-      "category": "イベント",
-      "area": "全市",
-      "publishedAt": "2026-12-14T10:00:25+09:00",
-      "source": "号外NET いわき市",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1EY3NGZmdIaXNVWlNSZVdieWZDZkJ4Ny1idWlzeFdNM1pWZ1FZQjRkM3kzaE04ZnpsQkNCbmtaT0g3WXRrdE1NeUUycXpjQkdmRS16cWQ2Y2JkUQ?oc=5",
-      "sourceHome": "https://iwaki.goguynet.jp",
-      "sourceGroup": "イベント",
-      "via": "google-news",
-      "note": "Google News検索RSSから見出しを自動取得。リンク先の原媒体で内容をご確認ください。",
-      "relatedSources": [],
-      "coverageCount": 1,
-      "priorityScore": 14,
-      "isBreaking": false,
-      "isOpeningClosing": false,
-      "isWeekendEvent": true,
-      "detailPath": "news/713d3860f566a884f2.html",
-      "weekendRankScore": 0,
-      "weekendEventGroup": "other",
-      "weekendRankLabel": "日程確認中",
-      "weekendRankReasons": [],
-      "isLongRunningEvent": false
-    },
-    {
-      "id": "0e7816dff974a4d802",
-      "title": "ハワイアンズオフィシャル施設「浜とく」運営スタート いわき、客室60室（福島民友新聞）",
-      "summary": "Yahoo!ニュースが「ハワイアンズオフィシャル施設「浜とく」運営スタート いわき、客室60室（福島民友新聞）」に関する情報を公開しています。詳細は出典元でご確認ください。",
-      "category": "暮らし",
-      "area": "全市",
-      "publishedAt": "2026-12-14T09:43:38+09:00",
-      "source": "Yahoo!ニュース",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wcnZpQ01Zd3Jqa1pvRFJxZjRHSWFPOGU3WGFjMUNxdG9PYW5FdTB2cloydXdZdjJoYk9sb05VdGdxSFFFU0N2UERsSVowd3J3d3hWVW4zemttUTEzemtqSFVuN0pmYWFZQzM5clZrM1ZhWmQyazNvaGhvYV9jdG8?oc=5",
-      "sourceHome": "https://news.yahoo.co.jp",
-      "sourceGroup": "開店・閉店",
-      "via": "google-news",
-      "note": "Google News検索RSSから見出しを自動取得。リンク先の原媒体で内容をご確認ください。",
-      "relatedSources": [
-        {
-          "source": "47NEWS",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1qZHhKN2QtcGJwVm5odUQxNGdwV0V3elFUOUZBdmc2U3lfb1VnTDB6cl9QQjdUdmNhV0xOZjVzaE16VnozSnk3NklFSQ?oc=5",
-          "publishedAt": "2026-12-14T08:30:00+09:00",
-          "via": "google-news"
-        }
-      ],
-      "coverageCount": 2,
-      "priorityScore": 33,
-      "isBreaking": false,
-      "isOpeningClosing": false,
-      "isWeekendEvent": false,
-      "detailPath": "news/0e7816dff974a4d802.html"
-    },
-    {
-      "id": "eea6c8b81296f9e3c0",
-      "title": "開催期間：第1回 2026年12月 2日(水) ※小雨決行・荒天中止 第2回 2026年12月15日(火) ※雨天中止 勿来の関公園内を散策しながら、歴史を感じてみませんか？ 12月2日(水)・12月15日(火)、いわき市勿来関文学歴史館周辺にて、いわきあるき2026「勿来関の文学・歴史・自然さんぽ」をが開催されます。 風情を感じながら、自然を観察、文学と歴史の舞台・勿来の関を散策し…",
-      "summary": "いわき市観光サイト・イベントに掲載されたイベント情報です。開催日：12月2日・12月15日。詳細は公式ページでご確認ください。",
-      "category": "イベント",
-      "area": "勿来",
-      "publishedAt": "2026-12-14T08:08:21+09:00",
-      "source": "いわき市観光サイト",
-      "sourceUrl": "https://kankou-iwaki.or.jp/event/51981",
-      "sourceGroup": "イベント",
-      "via": "tourism-event-list",
-      "note": "公式イベント情報から開催日・開催期間を自動取得。内容は公式ページで確認してください。",
-      "eventDates": [
-        {
-          "start": "2026-12-02",
-          "end": "2026-12-02"
-        },
-        {
-          "start": "2026-12-15",
-          "end": "2026-12-15"
-        }
-      ],
-      "eventStart": "2026-12-02",
-      "eventEnd": "2026-12-15",
-      "eventDateConfidence": 98,
-      "eventDateSource": "いわき市観光サイト・イベント",
-      "eventDateSourceUrl": "https://kankou-iwaki.or.jp/event/51981",
-      "eventDateEvidence": "いわきあるき2026 勿来関の文学・歴史・自然さんぽ《要事前申込》 開催期間：第1回 2026年12月 2日(水) ※小雨決行・荒天中止 第2回 2026年12月15日(火) ※雨天中止 勿来の関公園内を散策しながら、歴史を感じてみませんか？ 12月2日(水)・12月15日(火)、いわき市勿来関文学歴史館周辺にて、いわきあるき2026「勿来関の文学・歴史・自",
-      "eventDateMethod": "tourism-event-list",
-      "eventDateCheckedAt": "2026-12-15T16:58:09+09:00",
-      "isOpeningClosing": false,
-      "eventDateLabel": "12月2日・12月15日",
-      "isWeekendEvent": false,
-      "relatedSources": [],
-      "coverageCount": 1,
-      "priorityScore": 21,
-      "isBreaking": false,
-      "detailPath": "news/eea6c8b81296f9e3c0.html"
-    },
-    {
-      "id": "42013e1a3bf87614e0",
-      "title": "開催期間：2026年12月19日(土) 湯ノ岳自然学校inいわき 12月19日(土)に、湯ノ岳森の工房(旧湯の岳山荘前)にて、「ミニ門松作り」が開催されます お正月に飾るミニ門松を、自分の手で作ってみませんか。 新年を迎える準備を楽しみながら、手作りならではの一品に仕上げま…",
-      "summary": "いわき市観光サイト・イベントに掲載されたイベント情報です。開催日：12月19日。詳細は公式ページでご確認ください。",
-      "category": "イベント",
-      "area": "全市",
-      "publishedAt": "2026-12-14T08:08:21+09:00",
-      "source": "いわき市観光サイト",
-      "sourceUrl": "https://kankou-iwaki.or.jp/event/52475",
-      "sourceGroup": "イベント",
-      "via": "tourism-event-list",
-      "note": "公式イベント情報から開催日・開催期間を自動取得。内容は公式ページで確認してください。",
-      "eventDates": [
-        {
-          "start": "2026-12-19",
-          "end": "2026-12-19"
-        }
-      ],
-      "eventStart": "2026-12-19",
-      "eventEnd": "2026-12-19",
-      "eventDateConfidence": 98,
-      "eventDateSource": "いわき市観光サイト・イベント",
-      "eventDateSourceUrl": "https://kankou-iwaki.or.jp/event/52475",
-      "eventDateEvidence": "ミニ門松作り《要事前申込》 開催期間：2026年12月19日(土) 湯ノ岳自然学校inいわき 12月19日(土)に、湯ノ岳森の工房(旧湯の岳山荘前)にて、「ミニ門松作り」が開催されます お正月に飾るミニ門松を、自分の手で作ってみませんか",
-      "eventDateMethod": "tourism-event-list",
-      "eventDateCheckedAt": "2026-12-19T20:00:48+09:00",
-      "isOpeningClosing": false,
-      "eventDateLabel": "12月19日",
-      "isWeekendEvent": true,
-      "weekendRankScore": 130,
-      "weekendEventGroup": "weekend-pick",
-      "weekendRankLabel": "今週末まで",
-      "weekendRankReasons": [
-        "単日開催",
-        "今週末スタート",
-        "今週末まで"
-      ],
-      "isLongRunningEvent": false,
-      "relatedSources": [],
-      "coverageCount": 1,
-      "priorityScore": 31,
-      "isBreaking": false,
-      "detailPath": "news/42013e1a3bf87614e0.html"
-    },
-    {
-      "id": "cc6098ce6577225e56",
-      "title": "開催期間：2026年12月19日(土) 冒険の森探索と、自然の家で過ごすひとときを 12月19日(土)いわき海浜自然の家にて、「わくわく自然体験」が開催されます。参加対象は、学校生活や友だち関係などで学校に行きづらさを感じている県内の小学生・中学生とその保護者の方々です。午前中は冒険の森での野外…",
-      "summary": "いわき市観光サイト・イベントに掲載されたイベント情報です。開催日：12月19日。詳細は公式ページでご確認ください。",
-      "category": "イベント",
-      "area": "全市",
-      "publishedAt": "2026-12-14T08:08:21+09:00",
-      "source": "いわき市観光サイト",
-      "sourceUrl": "https://kankou-iwaki.or.jp/event/52383",
-      "sourceGroup": "イベント",
-      "via": "tourism-event-list",
-      "note": "公式イベント情報から開催日・開催期間を自動取得。内容は公式ページで確認してください。",
-      "eventDates": [
-        {
-          "start": "2026-12-19",
-          "end": "2026-12-19"
-        }
-      ],
-      "eventStart": "2026-12-19",
-      "eventEnd": "2026-12-19",
-      "eventDateConfidence": 98,
-      "eventDateSource": "いわき市観光サイト・イベント",
-      "eventDateSourceUrl": "https://kankou-iwaki.or.jp/event/52383",
-      "eventDateEvidence": "第4回わくわく自然体験 開催期間：2026年12月19日(土) 冒険の森探索と、自然の家で過ごすひとときを 12月19日(土)いわき海浜自然の家にて、「わくわく自然体験」が開催されます",
-      "eventDateMethod": "tourism-event-list",
-      "eventDateCheckedAt": "2026-12-19T20:00:48+09:00",
-      "isOpeningClosing": false,
-      "eventDateLabel": "12月19日",
-      "isWeekendEvent": true,
-      "weekendRankScore": 140,
-      "weekendEventGroup": "weekend-pick",
-      "weekendRankLabel": "今週末まで",
-      "weekendRankReasons": [
-        "単日開催",
-        "今週末スタート",
-        "今週末まで"
-      ],
-      "isLongRunningEvent": false,
-      "relatedSources": [],
-      "coverageCount": 1,
-      "priorityScore": 31,
-      "isBreaking": false,
-      "detailPath": "news/cc6098ce6577225e56.html"
     }
   ],
   "cleanup": {
-    "cleanedAt": "2026-12-20T23:31:07+09:00",
+    "cleanedAt": "2026-12-21T03:50:14+09:00",
     "removedCount": 0,
     "removedTitles": []
   },
   "weekendRanking": {
-    "rankedAt": "2026-12-20T14:31:07+00:00",
+    "rankedAt": "2026-12-20T18:50:14+00:00",
     "ruleVersion": "1.0",
-    "weekendPicks": 16,
-    "longRunning": 15
+    "weekendPicks": 8,
+    "longRunning": 11
   }
 }
